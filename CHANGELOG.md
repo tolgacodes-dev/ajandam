@@ -3,6 +3,49 @@
 Ajandam'ın sürüm notları. Her sürümün ilk bölümü uygulama içindeki güncelleme penceresinde de gösterilir.
 Sürüm numaraları [anlamsal sürümlemeye](https://semver.org/lang/tr/) uyar.
 
+## [5.2.0] – 2026-12-13
+
+Ajanda › Gün'de bugünkü kayıtlarını ve boş saatlerini bir arada görebilir, bekleyen bir işe zaman ayırabilirsin.
+
+- **Gün planı** çalışma saatlerine, açık takvimlerine ve hazırlık sürelerine bakar. Bir süre ve saat seçip işini planla. Yer yoksa ilk uygun güne geç.
+- **Rutinler** tekrar eden yapılacaklarını haftalık veya aylık gösterir. Günleri tek tek işaretleyebilirsin. Henüz gelmeyen günler tamamlanma oranını düşürmez.
+- **Hatırlatmalar** aynı gün içinde saatini değiştirdiğin kaydı yeni saatinde de hatırlatır. Gece yarısından hemen önceki uyarılar gün değişince kaybolmaz.
+- **Kayıtlarını korumak için** başka cihazında değişen işlem, ödeme veya ajanda kaydının üzerine eski formu yazmadan önce seni uyarırız.
+- **Giriş yaparken** nerede onay vereceğini görebilir, vazgeçip yeniden deneyebilir ve giriş tamamlanmazsa nedenini okuyabilirsin.
+
+---
+
+- Ayarlar › Hesap'ta giriş yöntemin ve hesap kodun görünür. İki cihazda kod aynıysa aynı hesaptasın. Oturumun kapanırsa yalnızca o hesaba bağlı yöntemle giriş yaparsın.
+- Daha önce açtığın bir tarayıcı sekmesinden döndüğünde yeni giriş denemen etkilenmez.
+- Yedek yüklerken disk dolarsa geri alınan kayıtlar yer açıldığında yeniden eklenmez.
+- Yedeğin buluta yüklenirken eklediğin kayıtlar da bir sonraki eşitlemeye dahil edilir.
+- Tekrarlayan bir kaydı başka aya taşırken ya da geri alırken kayıt kesintiye uğrarsa önceki veya yeni kopya korunur. İki kopya kalma ihtimali varsa Ajandam seni uyarır.
+- Notunu son değişiklikten hemen sonra silsen de güncel başlık ve metni Son silinenler'den geri getirebilirsin.
+- Kayıtlar yenilenirken takvimde gün seçmek, iş planlamak, yeni bir kayıt açmak veya Notlar'da filtre değiştirmek için tek dokunuş yeterli.
+- Bütçe sınırını yazarken eşitleme başlarsa tutarın yarım kaydedilmez. Başka cihazında aynı sınır değiştiyse Ajandam seni uyarır.
+- Haftalık takvimde ok tuşlarıyla ilerlerken seçtiğin saat dar ekranda da görünür kalır.
+- Notu açar açmaz başlığı seçtiğinde yazdıkların başlıkta kalır.
+- Büyük yazı kullanıyorsan uzun görev veya hesap adları sayfayı yana kaydırmaz.
+- Tablette ve dar pencerede Notlar'ın filtrelerine daha kolay dokunabilirsin. Etiket seçtiğinde şerit ve klavye odağı yerinde kalır.
+- Döviz hesabı içeren bir yedeği geri yüklerken TL toplamının cihazındaki kura göre değişebileceğini önceden görürsün.
+- Çok yıllık yedekler daha hızlı yüklenir. Uzun sürerse yüklemenin devam ettiğini görebilirsin.
+- Yedeği yükledikten sonra bütçe sınırını veya çalışma saatlerini değiştirirsen Geri al yeni seçimini korur.
+- Boş zaman önerileri gece yarısını aşan yol ve hazırlık sürelerini de hesaba katar. Takvim değişirse seçim sırasında öneriler yenilenir.
+- Gün planında **Çalışma saatleri** ile doğrudan başlangıç ve bitiş saatlerine ulaşabilirsin.
+- Süre tercihin bu cihazda hatırlanır. Bir işe saat verirken mevcut hatırlatman korunamıyorsa uygulama bunu sana söyler.
+- Özet'te Sade görünüm seçimin korunur. İşlem başka bir aya veya etkin filtrenin dışına kaydedildiğinde nerede olduğunu görürsün.
+- Ajanda filtrelerine uyan kayıt yoksa tümünü tek adımda gösterebilirsin.
+- Kayıtlar yenilenirken açık işlem menüsü ve klavyeyle seçtiğin satır yerinde kalır. Özet'te büyük tutarlar ekrana sığdırılırken sayfa kaymaz.
+- Animasyonları Sade olarak ayarladığında, kayıtlarının yüklenmesi uzun sürse de açılıştaki simge sabit kalır.
+- Kurulumu dar bir pencerede yaparken Geri düğmesiyle adım göstergesi ayrı kalır.
+- Özet ve Raporlar arasında dolaşırken önceki grafiklerin bellekte birikmesi giderildi.
+- Notun boşken Kod görünümüne geçsen de sekmen açık kalır. Görünüm değiştirince seçtiğin metin korunur. Tablette biçim çubuğunu kaydırarak son düğmeye ulaşabilirsin.
+- Ekran okuyucuyla takvimdeki günleri, hesap kartlarını ve yüklenme durumunu daha kolay takip edebilirsin.
+- **Telefonda Ayarlar** ekranında arama alanı başlığın altında. Seçili temanın yanında bir onay işareti var.
+- Çok sayıda işlemde arama, abonelikleri bulma, notlara kayıt bağlama ve hatırlatmaların hazırlanması hızlandı. Not araması hazırlanırken yazdığın metin korunur.
+- **Windows** küçük bir fiş görüntüsünde toplam tutarı okuyamazsa görüntüyü cihazında büyütüp yeniden dener.
+- **iPhone ve iPad** üzerinde Geri al düğmesi, ödeme onayladığın yerde belirmez.
+
 ## [5.0.0] – 2026-11-21
 
 Ajandam 5.0'da isteğe bağlı hesap geliyor: Apple ya da Google ile giriş yaparsan kayıtların ve eklerin şifreli olarak buluta yedeklenir ve cihazlarının arasında kendiliğinden eşitlenir. Hesap açmazsan her şey bugünkü gibi çalışır. 4.9'un yenilikleri de bu sürümde: yenilenen görünüm, Son silinenler, yazarak ödeme hatırlatması ve daha fazlası. Wi-Fi'de eşitleme, Karekodla aktar ve klasörle kendiliğinden eşitleme kaldırıldı. Öne çıkanlar:
