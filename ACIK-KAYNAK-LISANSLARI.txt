@@ -72,7 +72,7 @@ chrono                                  0.4.45            MIT OR Apache-2.0
 cipher                                  0.4.4             MIT OR Apache-2.0
 clipboard-win                           5.4.3             BSL-1.0
 const-oid                               0.9.6             Apache-2.0 OR MIT
-cookie                                  0.18.2            MIT OR Apache-2.0
+cookie                                  0.18.3            MIT OR Apache-2.0
 cpufeatures                             0.2.17            MIT OR Apache-2.0
 cpufeatures                             0.3.1             MIT OR Apache-2.0
 crc32fast                               1.5.3             MIT OR Apache-2.0
@@ -2622,7 +2622,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ----------------------------------------------------------------------------------------------------
-[38] Kullananlar: cookie 0.18.2
+[38] Kullananlar: cookie 0.18.3
 ----------------------------------------------------------------------------------------------------
 
                               Apache License
@@ -2829,7 +2829,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ----------------------------------------------------------------------------------------------------
-[39] Kullananlar: cookie 0.18.2
+[39] Kullananlar: cookie 0.18.3
 ----------------------------------------------------------------------------------------------------
 
 Copyright (c) 2017 Sergio Benitez
