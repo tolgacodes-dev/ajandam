@@ -77,7 +77,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top"><img src="docs/ekran/hesaplar.webp" alt="Hesaplar ve kredi kartı"><br><b>Hesaplar ve kartlar</b><br><sub>Kart limiti, kullanılabilir tutar, gelecek taksitler ve ekstre durumu.</sub></td>
-    <td width="50%" valign="top"><img src="docs/ekran/ajanda.webp" alt="Ajanda, ay görünümü ve yanında seçili günün paneli"><br><b>Ajanda</b><br><sub>Etkinlikler, yapılacaklar, ödeme günleri, projeler, resmî tatiller ve arifeler.</sub></td>
+    <td width="50%" valign="top"><img src="docs/ekran/ajanda.webp" alt="Ajanda’da etkinlikler, boş saatler ve haftalık rutinler"><br><b>Ajanda</b><br><sub>Gününü planla, boş saatlerine iş ekle ve rutinlerini takip et.</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><img src="docs/ekran/notlar.webp" alt="Not: yapılacaklar, kendiliğinden toplanan tutar tablosu ve yanında içindekiler"><br><b>Notlar</b><br><sub>Yazarken biçimlenen notlar, yapılacak listeleri, tutar tablosu, etiketler ve klasörler.</sub></td>
@@ -163,7 +163,7 @@ Tam liste sitede: [ajandam.dev/ozellikler](https://ajandam.dev/ozellikler/). Kı
 - **Para:** hesaplar, kredi kartları (kesim ve son ödeme günü, taksit, asgari ödeme), krediler, bütçe, abonelikler,
   hedefler, borç ve alacak; dövizli hesaplar, yatırımlar ve BES; ekstre ve hesap dökümü içe aktarma.
 - **Raporlar:** net varlık, nakit akışı, enflasyon ve kira artışı, yılın özeti, etiketler.
-- **Ajanda ve notlar:** etkinlikler, yapılacaklar, projeler, hatırlatmalar; yazarken biçimlenen notlar, tablolar, ekler.
+- **Ajanda ve notlar** bölümünde etkinliklerini, ödemelerini ve yapılacaklarını birlikte görürsün. Boş saatlerine iş ekleyebilir, rutinlerini haftalık ya da aylık izleyebilir, projelerine not, tablo ve ekler bağlayabilirsin.
 - **Her yerden hızlı ekleme:** "market 250" yazman yeter; Mac'te ⌥⌘A, Windows'ta Ctrl+Alt+Space ile başka uygulamadayken de.
 - **Hesap ve eşitleme (isteğe bağlı):** Apple ya da Google ile giriş; kayıtların cihazından şifrelenerek çıkar, anahtar sende kalır.
 
